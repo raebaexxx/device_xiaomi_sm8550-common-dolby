@@ -2,8 +2,11 @@
 vendor.audio.dolby.control.support=true
 ro.vendor.audio.dolby.spatial.profile=movie
 vendor.audio.useXiaomiSpatializer=true
+vendor.audio.noforceuseSpatializerCE=true
+persist.vendor.audio.effectimplenter=xiaomi
 
 # Dolby Display / Vision
 ro.vendor.display.dolbyvision.support=true
 ro.vendor.mi_sf.gallery_p3_dolby_opt=true
 debug.config.media.video.dolby_vision_suports=true
+debug.config.media.video.dolby_capture_supports=true
